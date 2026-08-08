@@ -1,6 +1,6 @@
 # Hi, I'm Shan 👋
 
-Computer Science student and undergraduate research team lead building
+Computer Science student building
 AI-powered systems across browser, backend, and embedded environments.
 
 ## What I'm working on
