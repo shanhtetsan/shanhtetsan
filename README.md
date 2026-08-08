@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Shan 👋
 
-<!--
-**shanhtetsan/shanhtetsan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and undergraduate research team lead building
+AI-powered systems across browser, backend, and embedded environments.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🕶️ **AI Smart Glasses** — real-time ESP32-S3, multimodal sensing,
+  WebSockets, FastAPI, and AI integration for blind and low-vision accessibility
+- 🌐 **Screen Agent** — private on-device webpage understanding using
+  WebLLM, WebGPU, Chrome Extensions, and accessibility APIs
+- 🤖 **Task Agent** — local-first AI task manager running LLM inference
+  directly in the browser
+
+## Technologies
+
+JavaScript • Python • C++ • React • FastAPI • Node.js • PostgreSQL •
+WebSockets • WebLLM • WebGPU • ESP32-S3
+
+## Interests
+
+Real-time AI systems • Accessibility • Backend Engineering • Embedded AI
