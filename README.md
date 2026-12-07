@@ -15,9 +15,6 @@
   <a href="mailto:shanhtetsan29@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
 </p>
 
 ---
@@ -31,7 +28,7 @@ The system combines embedded hardware, computer vision, thermal sensing, real-ti
 **Tech:** ESP32-S3 • C++ • Python • FastAPI • WebSockets • Computer Vision • Multimodal AI
 
 <p align="left">
-  <a href="YOUR_SMART_GLASSES_PROJECT_URL">
+  <a href="https://github.com/shanhtetsan/ai-glasses-research">
     <img src="https://img.shields.io/badge/View%20the%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
   </a>
 </p>
@@ -46,11 +43,6 @@ Screen Agent uses browser-based AI to understand webpage content locally while w
 
 **Tech:** JavaScript • Chrome Extensions • WebLLM • WebGPU • Accessibility APIs
 
-<p align="left">
-  <a href="YOUR_SCREEN_AGENT_URL">
-    <img src="https://img.shields.io/badge/View%20Screen%20Agent-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Screen Agent">
-  </a>
-</p>
 
 ---
 
@@ -61,6 +53,25 @@ A local-first AI task manager that runs language-model inference directly inside
 <p align="left">
   <a href="https://github.com/shanhtetsan/task-agent">
     <img src="https://img.shields.io/badge/View%20Task%20Agent-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Task Agent">
+  </a>
+</p>
+
+---
+
+## 📈 Markets & Trading Systems
+
+**Model vs Market:** my football models against Kalshi prediction-market prices, scored in public. A Dixon-Coles goals model, Brier-score evaluation, and walk-forward backtests with no look-ahead.
+
+**Order Book:** a C++20 limit order book with price-time priority matching, built to learn how exchanges match buyers and sellers.
+
+**Tech:** Python • C++ • Probability models • Backtesting • Market data
+
+<p align="left">
+  <a href="https://github.com/shanhtetsan/model-vs-market">
+    <img src="https://img.shields.io/badge/View%20Model%20vs%20Market-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Model vs Market">
+  </a>
+  <a href="https://github.com/shanhtetsan/orderbook">
+    <img src="https://img.shields.io/badge/View%20Order%20Book-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="View Order Book">
   </a>
 </p>
 
@@ -83,7 +94,7 @@ A local-first AI task manager that runs language-model inference directly inside
 
 ## 🔬 Interests
 
-**Real-Time AI Systems** • **Accessibility** • **Computer Vision** • **Backend Engineering** • **Embedded AI**
+**Real-Time AI Systems** • **Fintech & Markets** • **Accessibility** • **Computer Vision** • **Backend Engineering** • **Embedded AI**
 
 ---
 
