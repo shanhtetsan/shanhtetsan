@@ -50,6 +50,21 @@ The study dashboard for the glasses: start a session, see whether data is still 
 
 ---
 
+## 🦮 Screen Agent · React + TypeScript
+
+A Chrome extension that lets blind and low-vision users browse websites by talking to it.
+Ask in plain English and it reads the page or clicks and types for you. The AI runs inside
+the browser, so nothing leaves the user's computer.
+
+- **84.6% task completion** in our spring pilot; rebuilt in React + TypeScript over the summer.
+- Small components, one shared store and custom hooks (voice input, the agent, screen-reader announcements).
+- The AI's replies are checked before the extension acts on them. 700+ tests.
+
+**React · TypeScript · Chrome Extension · in-browser AI (WebLLM)**
+&nbsp;→ [screen-agent](https://github.com/shanhtetsan/screen-agent)
+
+---
+
 ## 🛒 Sell Me A Pen · real-time marketplace (team project)
 
 A marketplace for CUNY students with listings, chat, video calls and Stripe checkout.
@@ -75,7 +90,6 @@ Coding Jesus's series, then debugged on my own setup with AddressSanitizer.
 ## 🧩 Also
 
 - **Task Agent:** a study planner whose AI runs fully in the browser (React + WebLLM). → [task-agent](https://github.com/shanhtetsan/task-agent)
-- **Screen Agent:** a Chrome extension that lets blind users navigate web pages by conversation, with the model on-device. 84.6% task completion in our spring pilot; later rebuilt in React + TypeScript (17 components, Zustand, 700+ tests). → [screen-agent](https://github.com/shanhtetsan/screen-agent)
 
 ---
 
