@@ -1,11 +1,12 @@
 <h1 align="center">Hi, I'm Shan 👋</h1>
 
 <p align="center">
-  Computer Science Student • Undergraduate Researcher
+  CS student at BMCC (CUNY) · Undergraduate researcher · Team lead, AI Smart Glasses (NSF-funded)
 </p>
 
 <p align="center">
-  Building AI systems across accessibility, embedded computing, and the web.
+  I build real-time systems end to end: device to backend to the screen a person uses.<br>
+  Next: trading and market infrastructure.
 </p>
 
 <p align="center">
@@ -19,94 +20,66 @@
 
 ---
 
-## 🕶️ AI Smart Glasses
+## 🕶️ AI Smart Glasses · real-time backend
 
-I'm building a real-time multimodal assistive AI system for blind and low-vision accessibility.
+Glasses for blind and low-vision walkers. An ESP32 streams camera, thermal and motion data over
+WebSockets to a FastAPI backend on Fly.io, which talks to Gemini Live and sends spoken guidance
+back through an iPhone app I wrote in Swift.
 
-The system combines embedded hardware, computer vision, thermal sensing, real-time audio, WebSockets, FastAPI, and multimodal AI to help users better understand and navigate their surroundings.
+- About **90% task success** so far in indoor navigation tests with blind users at VISIONS (NYC).
+- Gemini sessions end after ~10 minutes, so the backend sends a frame every 0.75 s and reconnects before the cutoff.
+- Every question, frame and answer is written to disk first and uploaded after the session, so a bad network can't lose study data.
 
-**Tech:** ESP32-S3 • C++ • Python • FastAPI • WebSockets • Computer Vision • Multimodal AI
-
-<p align="left">
-  <a href="https://github.com/shanhtetsan/ai-glasses-research">
-    <img src="https://img.shields.io/badge/View%20the%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
-  </a>
-</p>
-
----
-
-## 🌐 Screen Agent
-
-A Chrome extension exploring private, on-device webpage understanding and AI-powered accessibility.
-
-Screen Agent uses browser-based AI to understand webpage content locally while working with Chrome Extensions and accessibility APIs.
-
-**Tech:** JavaScript • Chrome Extensions • WebLLM • WebGPU • Accessibility APIs
-
+**Python · FastAPI · WebSockets · Swift · C++ (ESP32) · Fly.io**
+&nbsp;→ [ai-glasses-research](https://github.com/shanhtetsan/ai-glasses-research)
 
 ---
 
-## 🤖 Task Agent
+## 📊 Research Platform · full-stack dashboard
 
-A local-first AI task manager that runs language-model inference directly inside the browser.
+The study dashboard for the glasses: start a session, see whether data is still arriving
+(LIVE / SLOW / STALE), then review every question and answer with its latency and tag what went wrong.
 
-<p align="left">
-  <a href="https://github.com/shanhtetsan/task-agent">
-    <img src="https://img.shields.io/badge/View%20Task%20Agent-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Task Agent">
-  </a>
-</p>
+- Ingest API with per-session tokens, request validation and per-event results.
+- 11-table Postgres schema; camera keyframes kept in private storage, not the database.
 
----
-
-## 📈 Markets & Trading Systems
-
-**Model vs Market:** my football models against Kalshi prediction-market prices, scored in public. A Dixon-Coles goals model, Brier-score evaluation, and walk-forward backtests with no look-ahead.
-
-**Order Book:** a C++20 limit order book with price-time priority matching, built to learn how exchanges match buyers and sellers.
-
-**Tech:** Python • C++ • Probability models • Backtesting • Market data
-
-<p align="left">
-  <a href="https://github.com/shanhtetsan/model-vs-market">
-    <img src="https://img.shields.io/badge/View%20Model%20vs%20Market-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Model vs Market">
-  </a>
-  <a href="https://github.com/shanhtetsan/orderbook">
-    <img src="https://img.shields.io/badge/View%20Order%20Book-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="View Order Book">
-  </a>
-</p>
+**Next.js · React · TypeScript · PostgreSQL · Prisma · Zod**
+&nbsp;→ [ai-glasses-research-platform](https://github.com/shanhtetsan/ai-glasses-research-platform)
 
 ---
 
-## 🛠️ Technologies
+## 🛒 Sell Me A Pen · real-time marketplace (team project)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-</p>
+A marketplace for CUNY students with listings, chat, video calls and Stripe checkout.
+I built the real-time parts: buyer–seller chat with Socket.IO and in-app video calls with WebRTC.
+
+**React · Node/Express · PostgreSQL · Socket.IO · WebRTC**
+&nbsp;→ [frontend](https://github.com/Capstone-iii-marketplace/frontend) · [backend](https://github.com/Capstone-iii-marketplace/backend) · [live app](https://frontend-vert-one-e9v7pz4zk4.vercel.app)
 
 ---
 
-## 🔬 Interests
+## 📈 Markets
 
-**Real-Time AI Systems** • **Fintech & Markets** • **Accessibility** • **Computer Vision** • **Backend Engineering** • **Embedded AI**
+**Model vs Market:** my Premier League goals model against Kalshi prediction-market prices,
+scored in public with Brier scores and walk-forward backtests (no look-ahead).
+&nbsp;→ [model-vs-market](https://github.com/shanhtetsan/model-vs-market)
+
+**Order Book:** a C++20 limit order book with price-time priority matching. Built while following
+Coding Jesus's series, then debugged on my own setup with AddressSanitizer.
+&nbsp;→ [orderbook](https://github.com/shanhtetsan/orderbook)
 
 ---
 
-## 📫 Get in touch
+## 🧩 Also
 
-I'm always interested in AI, accessibility, research, and engineering opportunities.
+- **Task Agent:** a study planner whose AI runs fully in the browser (React + WebLLM). → [task-agent](https://github.com/shanhtetsan/task-agent)
+- **Screen Agent:** a Chrome extension that lets blind users navigate web pages by conversation, with the model on-device. 84.6% task completion in our spring pilot; later rebuilt in React + TypeScript. (Repo private.)
 
-<p>
-  <a href="https://www.linkedin.com/in/shanhtetsan29/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:shanhtetsan29@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+---
+
+## 🛠️ Tools
+
+**Languages:** Python · JavaScript / TypeScript · C++ · Java · Swift<br>
+**Web:** React · Next.js · Node/Express · FastAPI · REST · WebSockets<br>
+**Data:** PostgreSQL · Prisma · Sequelize<br>
+**Infra:** Fly.io · Vercel · Git
