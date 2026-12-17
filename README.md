@@ -75,7 +75,7 @@ Coding Jesus's series, then debugged on my own setup with AddressSanitizer.
 ## 🧩 Also
 
 - **Task Agent:** a study planner whose AI runs fully in the browser (React + WebLLM). → [task-agent](https://github.com/shanhtetsan/task-agent)
-- **Screen Agent:** a Chrome extension that lets blind users navigate web pages by conversation, with the model on-device. 84.6% task completion in our spring pilot; later rebuilt in React + TypeScript. (Repo private.)
+- **Screen Agent:** a Chrome extension that lets blind users navigate web pages by conversation, with the model on-device. 84.6% task completion in our spring pilot; later rebuilt in React + TypeScript (17 components, Zustand, 700+ tests). → [screen-agent](https://github.com/shanhtetsan/screen-agent)
 
 ---
 
