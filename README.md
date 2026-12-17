@@ -50,7 +50,7 @@ The study dashboard for the glasses: start a session, see whether data is still 
 
 ---
 
-## 🦮 Screen Agent · React + TypeScript
+## 🗣️ Screen Agent · React + TypeScript
 
 A Chrome extension that lets blind and low-vision users browse websites by talking to it.
 Ask in plain English and it reads the page or clicks and types for you. The AI runs inside
