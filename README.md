@@ -22,6 +22,8 @@
 
 ## 🕶️ AI Smart Glasses · real-time backend
 
+<img src="https://raw.githubusercontent.com/shanhtetsan/ai-glasses-research/main/docs/figures/inside_real.png" width="620" alt="The glasses and their parts: heat sensor, camera, motion sensor, Wi-Fi computer (ESP32-S3) and a portable battery">
+
 Glasses for blind and low-vision walkers. An ESP32 streams camera, thermal and motion data over
 WebSockets to a FastAPI backend on Fly.io, which talks to Gemini Live and sends spoken guidance
 back through an iPhone app I wrote in Swift.
